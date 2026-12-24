@@ -1,5 +1,12 @@
 # SteadyTrack Archive
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset=".github/readme/outcomes-still.jpg">
+  <img src=".github/readme/outcomes.svg" width="100%" alt="Bars fill for 12 Alberta courses, one tick per learning outcome, 823 in all.">
+</picture>
+
+*Every learning outcome in `data/curriculum/`, by course and unit.*
+
 SteadyTrack is an archived local-first study tracker for Alberta high-school students. This public snapshot is meant to be downloaded, run locally, inspected, and reused as a learning project.
 
 No hosted database, deployment account, analytics service, or private credential is required.
